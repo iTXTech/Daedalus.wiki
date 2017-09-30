@@ -52,7 +52,7 @@ Advanced users
     * sy618 / hosts / dnsad - to advertise the DNSMasq rule
     * sy618 / hosts / dnsfq - FQ with DNSMasq rules
 
-__If you find any of them is good, please click on the upper right corner of the [Star] button oh ~__
+__If you find any of them is good, please click on the upper right corner of the [Star] button oh__
 
 Android 5.0 or lower
 -----------------------------
