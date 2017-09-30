@@ -1,4 +1,4 @@
 Manual
 -----------
-* [中文版](https://github.com/iTXTech/Daedalus/wiki/使用手册)
-* [English edition]() - Under construct
+* [中文版](使用手册.md)
+* [English edition](Manual.md)
