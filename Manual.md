@@ -81,11 +81,6 @@ Android 7.1 and above
 -----------------------------
 * Quickly enabled via desktop shortcuts (long press desktop icon)
 
-
-
-
-
-
 User note
 ------------------------------
 * The main maintainers of this project love to study, so the update time is uncertain
